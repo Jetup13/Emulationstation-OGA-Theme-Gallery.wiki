@@ -6,7 +6,7 @@ Here, I'll try to answer as many frequently asked questions about themes on OGA 
 
 You can download a theme from github by hitting the green button `Code > Download Zip`
 
-Unzip contents into your distributions theme folder. Not all folders are the same between distributions. For example you can access ArkOS theme folder on the EASYROMS partition `themes\` folder.
+Unzip contents into your distributions theme folder. Not all folders are the same between OS distributions. For example you can access ArkOS theme folder on the EASYROMS partition `themes\` folder.
 
 # Missing Systems
 
@@ -23,7 +23,7 @@ Make sure you've placed the theme correctly in the theme folder
 |`themes\themename\theme.xml`|Right|
 |`theme\themename\themename\theme.xml`|Wrong|
 
-* Every distribution is not 1/1 so you might need to change a few image and system folders names around to match that of your distributions. For instance ArkOS uses `pokemonmini` while TheRA\351elec use `pokemini`  
+* Every distribution is not 1/1 so you might need to change a few image and system folders names around to match that of your OS distribution. For instance ArkOS uses `pokemonmini` while TheRA\351elec use `pokemini`  
 
 # Theme doesn't fit screen
 
