@@ -7,6 +7,7 @@
 | [Base Text](https://github.com/Jetup13/es-theme-base-text)                     | ![](https://i.imgur.com/qFeyzXW.png)![](https://i.imgur.com/LrdBE8c.png)|Yes|Yes|
 | [ChicueloAP](https://github.com/Jetup13/es-theme-ChicueloAP)                   | ![](https://i.imgur.com/TAuhryJ.png)![](https://i.imgur.com/F8Htax4.png)|Yes|Untested|
 | [CodyFlux](https://github.com/CodyV59/es-theme-CODY-FLUX)                      | ![](https://i.imgur.com/zYng4m9.png)![](https://i.imgur.com/y3pCml2.png)|No |Yes|
+| [CodyFuckPlastic](https://github.com/CodyV59/es-theme-CODY-FUCKYPLASTICS)      | ![](https://i.imgur.com/QE6eBZL.png)![](https://i.imgur.com/1MMiymt.png)|No |Yes|
 | [CodyDarkteck](https://github.com/CodyV59/es-theme-CODY-DARKTECK)              | ![](https://i.imgur.com/7GfwmzM.png)![](https://i.imgur.com/PBwsTI8.png)|No |Yes|
 | [CodyDestroy](https://github.com/CodyV59/es-theme-CODY-DESTROY-THE-RG351V)     | ![](https://i.imgur.com/IeRpw0N.png)![](https://i.imgur.com/ONO9fsw.png)|No |Yes|
 | [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|
