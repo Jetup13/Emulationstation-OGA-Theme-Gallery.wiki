@@ -10,6 +10,7 @@
 | [CodyFuckPlastic](https://github.com/CodyV59/es-theme-CODY-FUCKYPLASTICS)      | ![](https://i.imgur.com/QE6eBZL.png)![](https://i.imgur.com/1MMiymt.png)|No |Yes|
 | [CodyDarkteck](https://github.com/CodyV59/es-theme-CODY-DARKTECK)              | ![](https://i.imgur.com/7GfwmzM.png)![](https://i.imgur.com/PBwsTI8.png)|No |Yes|
 | [CodyDestroy](https://github.com/CodyV59/es-theme-CODY-DESTROY-THE-RG351V)     | ![](https://i.imgur.com/IeRpw0N.png)![](https://i.imgur.com/ONO9fsw.png)|No |Yes|
+| [CrystalRGB10](https://github.com/farfenkugell/Crystal_RGB10)                  | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|
 | [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|
 | [EpicNoir](https://github.com/Jetup13/es-theme-epicnoir)                       | ![](https://i.imgur.com/KzQBtYu.png)![](https://i.imgur.com/UkhyF5D.png)|Yes|Untested|
 | [EpicCody](https://github.com/CodyV59/es-theme-epic-cody-RG351P-M)             | ![](https://i.imgur.com/Xa034oj.png)![](https://i.imgur.com/cBjF2RO.png)|Yes|[Yes](https://github.com/CodyV59/es-theme-epic-cody-RG351V)|
