@@ -1,26 +1,26 @@
 
 
-| Theme Name        | Preview     |480x320|640x480|
-| ------------------|:-------------:|:------:|:------:|
-| [ArkOS-Carbon](https://github.com/Jetup13/es-theme-arkos-carbon)               | ![](https://i.imgur.com/dpVgzBv.png)![](https://i.imgur.com/JBvX0ox.png)|Yes|Untested|
-| [Art-Book](https://github.com/Jetup13/es-theme-art-book-3-2)                   | ![](https://i.imgur.com/TgVXVYd.png)![](https://i.imgur.com/QUgYTny.png)|Yes|Untested|
-| [Base Text](https://github.com/Jetup13/es-theme-base-text)                     | ![](https://i.imgur.com/qFeyzXW.png)![](https://i.imgur.com/LrdBE8c.png)|Yes|Yes|
-| [ChicueloAP](https://github.com/Jetup13/es-theme-ChicueloAP)                   | ![](https://i.imgur.com/TAuhryJ.png)![](https://i.imgur.com/F8Htax4.png)|Yes|Untested|
-| [CodyFlux](https://github.com/CodyV59/es-theme-CODY-FLUX)                      | ![](https://i.imgur.com/zYng4m9.png)![](https://i.imgur.com/y3pCml2.png)|No |Yes|
-| [CodyFuckPlastic](https://github.com/CodyV59/es-theme-CODY-FUCKYPLASTICS)      | ![](https://i.imgur.com/QE6eBZL.png)![](https://i.imgur.com/1MMiymt.png)|No |Yes|
-| [CodyDarkteck](https://github.com/CodyV59/es-theme-CODY-DARKTECK)              | ![](https://i.imgur.com/7GfwmzM.png)![](https://i.imgur.com/PBwsTI8.png)|No |Yes|
-| [CodyDestroy](https://github.com/CodyV59/es-theme-CODY-DESTROY-THE-RG351V)     | ![](https://i.imgur.com/IeRpw0N.png)![](https://i.imgur.com/ONO9fsw.png)|No |Yes|
-| [CrystalRGB10](https://github.com/farfenkugell/Crystal_RGB10)                  | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|
-| [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|
-| [EpicNoir](https://github.com/Jetup13/es-theme-epicnoir)                       | ![](https://i.imgur.com/KzQBtYu.png)![](https://i.imgur.com/UkhyF5D.png)|Yes|Untested|
-| [EpicCody](https://github.com/CodyV59/es-theme-epic-cody-RG351P-M)             | ![](https://i.imgur.com/Xa034oj.png)![](https://i.imgur.com/cBjF2RO.png)|Yes|[Yes](https://github.com/CodyV59/es-theme-epic-cody-RG351V)|
-| [Freeplay](https://github.com/Jetup13/es-theme-pixel)                          | ![](https://i.imgur.com/GSDBVcI.png)![](https://i.imgur.com/GPsOC3y.png)|Yes|Yes|
-| [GBZ35_Mod](https://github.com/Jetup13/es-theme-gbz35_mod)                     | ![](https://i.imgur.com/wz67D79.png)![](https://i.imgur.com/sQhAmfm.png)|Yes|Yes|
-| [Magical-Pixel](https://github.com/Jetup13/es-theme-magical-pixel)             | ![](https://i.imgur.com/Dwcb1I3.png)![](https://i.imgur.com/g3tMmsl.png)|Yes|Yes|
-| [Minimal-ArkOS](https://github.com/Jetup13/es-theme-minimal-arkos)             | ![](https://i.imgur.com/H7FaDsl.png)![](https://i.imgur.com/Hj3eXVF.png)|Yes|Yes|
-| [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|
-| [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|
-| [SagaNX](https://github.com/Jetup13/es-theme-saganx)                           | ![](https://i.imgur.com/fDw8gzi.png)![](https://i.imgur.com/UGustp0.png)|Yes|Yes|
-| [Solo-Horizontal](https://github.com/Jetup13/es-theme-solo-horizontal-arkos-ed)| ![](https://i.imgur.com/e6kvjab.png)![](https://i.imgur.com/uIUXD5a.png)|Yes|Untested|
-| [Switch](https://github.com/Jetup13/es-theme-switch)                           | ![](https://i.imgur.com/sY9zKoj.png)![](https://i.imgur.com/6y2M8aw.png)|Yes|Yes|
-| [WoodyCody](https://github.com/CodyV59/es-theme-WOODY-CODY-RG351V)             | ![](https://i.imgur.com/bmtOQSQ.png)![](https://i.imgur.com/gfruypb.png)|No |Yes|
+| Theme Name        | Preview     |480x320|640x480|854x480|
+| ------------------|:-------------:|:------:|:------:|:------:|
+| [ArkOS-Carbon](https://github.com/Jetup13/es-theme-arkos-carbon)               | ![](https://i.imgur.com/dpVgzBv.png)![](https://i.imgur.com/JBvX0ox.png)|Yes|Untested|Untested|
+| [Art-Book](https://github.com/Jetup13/es-theme-art-book-3-2)                   | ![](https://i.imgur.com/TgVXVYd.png)![](https://i.imgur.com/QUgYTny.png)|Yes|Untested|Untested|
+| [Base Text](https://github.com/Jetup13/es-theme-base-text)                     | ![](https://i.imgur.com/qFeyzXW.png)![](https://i.imgur.com/LrdBE8c.png)|Yes|Yes|Yes|
+| [ChicueloAP](https://github.com/Jetup13/es-theme-ChicueloAP)                   | ![](https://i.imgur.com/TAuhryJ.png)![](https://i.imgur.com/F8Htax4.png)|Yes|Untested|Untested|
+| [CodyFlux](https://github.com/CodyV59/es-theme-CODY-FLUX)                      | ![](https://i.imgur.com/zYng4m9.png)![](https://i.imgur.com/y3pCml2.png)|No |Yes|Untested|
+| [CodyFuckPlastic](https://github.com/CodyV59/es-theme-CODY-FUCKYPLASTICS)      | ![](https://i.imgur.com/QE6eBZL.png)![](https://i.imgur.com/1MMiymt.png)|No |Yes|Untested|
+| [CodyDarkteck](https://github.com/CodyV59/es-theme-CODY-DARKTECK)              | ![](https://i.imgur.com/7GfwmzM.png)![](https://i.imgur.com/PBwsTI8.png)|No |Yes|Untested|
+| [CodyDestroy](https://github.com/CodyV59/es-theme-CODY-DESTROY-THE-RG351V)     | ![](https://i.imgur.com/IeRpw0N.png)![](https://i.imgur.com/ONO9fsw.png)|No |Yes|Untested|
+| [CrystalRGB10](https://github.com/farfenkugell/Crystal_RGB10)                  | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|Untested|
+| [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|Untested|
+| [EpicNoir](https://github.com/Jetup13/es-theme-epicnoir)                       | ![](https://i.imgur.com/KzQBtYu.png)![](https://i.imgur.com/UkhyF5D.png)|Yes|Untested|Untested|
+| [EpicCody](https://github.com/CodyV59/es-theme-epic-cody-RG351P-M)             | ![](https://i.imgur.com/Xa034oj.png)![](https://i.imgur.com/cBjF2RO.png)|Yes|[Yes](https://github.com/CodyV59/es-theme-epic-cody-RG351V)|Untested|
+| [Freeplay](https://github.com/Jetup13/es-theme-pixel)                          | ![](https://i.imgur.com/GSDBVcI.png)![](https://i.imgur.com/GPsOC3y.png)|Yes|Yes|Untested|
+| [GBZ35_Mod](https://github.com/Jetup13/es-theme-gbz35_mod)                     | ![](https://i.imgur.com/wz67D79.png)![](https://i.imgur.com/sQhAmfm.png)|Yes|Yes|Untested|
+| [Magical-Pixel](https://github.com/Jetup13/es-theme-magical-pixel)             | ![](https://i.imgur.com/Dwcb1I3.png)![](https://i.imgur.com/g3tMmsl.png)|Yes|Yes|Untested|
+| [Minimal-ArkOS](https://github.com/Jetup13/es-theme-minimal-arkos)             | ![](https://i.imgur.com/H7FaDsl.png)![](https://i.imgur.com/Hj3eXVF.png)|Yes|Yes|Untested|
+| [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Untested|
+| [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|Untested|
+| [SagaNX](https://github.com/Jetup13/es-theme-saganx)                           | ![](https://i.imgur.com/fDw8gzi.png)![](https://i.imgur.com/UGustp0.png)|Yes|Yes|Yes|
+| [Solo-Horizontal](https://github.com/Jetup13/es-theme-solo-horizontal-arkos-ed)| ![](https://i.imgur.com/e6kvjab.png)![](https://i.imgur.com/uIUXD5a.png)|Yes|Untested|Untested|
+| [Switch](https://github.com/Jetup13/es-theme-switch)                           | ![](https://i.imgur.com/sY9zKoj.png)![](https://i.imgur.com/6y2M8aw.png)|Yes|Yes|Yes|
+| [WoodyCody](https://github.com/CodyV59/es-theme-WOODY-CODY-RG351V)             | ![](https://i.imgur.com/bmtOQSQ.png)![](https://i.imgur.com/gfruypb.png)|No |Yes|Untested|
