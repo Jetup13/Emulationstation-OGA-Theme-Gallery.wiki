@@ -21,6 +21,8 @@
 | [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Untested|
 | [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|Untested|
 | [SagaNX](https://github.com/Jetup13/es-theme-saganx)                           | ![](https://i.imgur.com/fDw8gzi.png)![](https://i.imgur.com/UGustp0.png)|Yes|Yes|Yes|
+| [SagaParagon](https://github.com/Jetup13/es-theme-sagaparagon)                 | ![](https://i.imgur.com/NjvbOUG.png)![](https://i.imgur.com/y0KmZ0k.png)|Yes|Yes|Yes|
+| [SagaSlice](https://github.com/Jetup13/es-theme-sagaslice)                     | ![](https://i.imgur.com/X87P87V.png)![](https://i.imgur.com/y0KmZ0k.png)|Yes|Yes|Yes|
 | [SagaWorld](https://github.com/Jetup13/es-theme-sagaworld)                     | ![](https://i.imgur.com/LXBuAL0.png)![](https://i.imgur.com/y0KmZ0k.png)|Yes|Yes|Yes|
 | [Solo-Horizontal](https://github.com/Jetup13/es-theme-solo-horizontal-arkos-ed)| ![](https://i.imgur.com/e6kvjab.png)![](https://i.imgur.com/uIUXD5a.png)|Yes|Untested|Untested|
 | [Switch](https://github.com/Jetup13/es-theme-switch)                           | ![](https://i.imgur.com/sY9zKoj.png)![](https://i.imgur.com/6y2M8aw.png)|Yes|Yes|Yes|
