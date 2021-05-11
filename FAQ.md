@@ -8,7 +8,7 @@ You can download a theme from github by hitting the green button `Code > Downloa
 
 Unzip contents into your distributions theme folder. Not all folders are the same between OS distributions. For example you can access ArkOS theme folder on the EASYROMS partition `themes\` folder.
 
-You can also download themes using [Theme Master by JohnIrivine1433](https://github.com/JohnIrvine1433/ThemeMaster) (if using ArkOS or TheRA). 351elec also has a theme downloader
+You can also download themes using [Theme Master by JohnIrivine1433](https://github.com/JohnIrvine1433/ThemeMaster) (if using ArkOS or TheRA). 351elec also has a theme downloader built into emulationstation.
 
 # Missing Systems
 
