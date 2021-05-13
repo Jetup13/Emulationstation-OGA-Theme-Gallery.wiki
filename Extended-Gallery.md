@@ -11,14 +11,14 @@
 | [CodyDarkteck](https://github.com/CodyV59/es-theme-CODY-DARKTECK)              | ![](https://i.imgur.com/7GfwmzM.png)![](https://i.imgur.com/PBwsTI8.png)|No |Yes|Untested|
 | [CodyDestroy](https://github.com/CodyV59/es-theme-CODY-DESTROY-THE-RG351V)     | ![](https://i.imgur.com/IeRpw0N.png)![](https://i.imgur.com/ONO9fsw.png)|No |Yes|Untested|
 | [CrystalRGB10](https://github.com/farfenkugell/Crystal_RGB10)                  | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|Untested|
-| [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|Untested|
+| [Custom-Box](https://github.com/Jetup13/es-theme-custom-box)                   | ![](https://i.imgur.com/gjqAFul.png)![](https://i.imgur.com/aYSGwC0.png)|Yes|Untested|No|
 | [EpicNoir](https://github.com/Jetup13/es-theme-epicnoir)                       | ![](https://i.imgur.com/KzQBtYu.png)![](https://i.imgur.com/UkhyF5D.png)|Yes|Untested|Untested|
 | [EpicCody](https://github.com/CodyV59/es-theme-epic-cody-RG351P-M)             | ![](https://i.imgur.com/Xa034oj.png)![](https://i.imgur.com/cBjF2RO.png)|Yes|[Yes](https://github.com/CodyV59/es-theme-epic-cody-RG351V)|Untested|
 | [Freeplay](https://github.com/Jetup13/es-theme-pixel)                          | ![](https://i.imgur.com/GSDBVcI.png)![](https://i.imgur.com/GPsOC3y.png)|Yes|Yes|Untested|
 | [GBZ35_Mod](https://github.com/Jetup13/es-theme-gbz35_mod)                     | ![](https://i.imgur.com/wz67D79.png)![](https://i.imgur.com/sQhAmfm.png)|Yes|Yes|Untested|
 | [Magical-Pixel](https://github.com/Jetup13/es-theme-magical-pixel)             | ![](https://i.imgur.com/Dwcb1I3.png)![](https://i.imgur.com/g3tMmsl.png)|Yes|Yes|Untested|
 | [Minimal-ArkOS](https://github.com/Jetup13/es-theme-minimal-arkos)             | ![](https://i.imgur.com/H7FaDsl.png)![](https://i.imgur.com/Hj3eXVF.png)|Yes|Yes|Untested|
-| [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Untested|
+| [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Yes|
 | [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|Untested|
 | [SagaCrystal](https://github.com/Jetup13/es-theme-sagacrystal)                 | ![](https://i.imgur.com/aWazxRh.png)![](https://i.imgur.com/vdbLKdF.png)|Yes|Yes|Yes|
 | [SagaNX](https://github.com/Jetup13/es-theme-saganx)                           | ![](https://i.imgur.com/fDw8gzi.png)![](https://i.imgur.com/UGustp0.png)|Yes|Yes|Yes|
