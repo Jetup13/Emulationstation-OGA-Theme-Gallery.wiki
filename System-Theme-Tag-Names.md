@@ -1,5 +1,13 @@
 System list for each distributions. Includes the `<theme>` tag as defined in each distro's `es_system.cfg`. Use this if a theme is missing a system image or element. Note: List is incomplete
 
+Emulationstation hardcoded
+--------------------------|
+auto-allgames
+auto-favorites
+auto-lastplayed
+custom-collwctions
+
+
 System |351elec|ArkOS|TheRA|
 -------|-------|-----|-----|
 3DO    |3do    |3do  |  |
@@ -81,6 +89,7 @@ Nintendo Gameboy Hacks|gbh|gbh|gbh|
 Nintendo Gameboy|gb|gb|gb|
 Nintendo Hacks|nesh|nesh|nesh|
 Nintendo Satellaview|satellaview|satellaview|satellaview|
+Nintendo Sufami|sufami|sufami|sufami|
 Nintendo Super Gameboy||sgb||
 Nintendo Virtual Boy|virtualboy|virtualboy|virtualboy|
 Nintendo|nes|nes|nes|
@@ -137,4 +146,4 @@ TV|||tv|
 Uzebox|uzebox|uzebox||
 VTech CreatiVision|||creativion|
 Watara Supervision|supervision|supervision|supervision|
-Welback Holdings Megaduck|||megaduck|
+Welback Holdings Megaduck|megaduck||megaduck|
