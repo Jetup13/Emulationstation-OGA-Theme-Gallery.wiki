@@ -5,6 +5,7 @@
 | [ArkOS-Carbon](https://github.com/Jetup13/es-theme-arkos-carbon)               | ![](https://i.imgur.com/dpVgzBv.png)![](https://i.imgur.com/JBvX0ox.png)|Yes|Untested|Untested|
 | [Art-Book](https://github.com/Jetup13/es-theme-art-book-3-2)                   | ![](https://i.imgur.com/TgVXVYd.png)![](https://i.imgur.com/QUgYTny.png)|Yes|Untested|Untested|
 | [Base Text](https://github.com/Jetup13/es-theme-base-text)                     | ![](https://i.imgur.com/qFeyzXW.png)![](https://i.imgur.com/LrdBE8c.png)|Yes|Yes|Yes|
+| [BannerOGSMAX](https://github.com/Jetup13/es-theme-banner-ogsmax)              | ![](https://i.imgur.com/65JUQgw.png)![](https://i.imgur.com/3H6yvKz.png)|No |No |Yes|
 | [ChicueloAP](https://github.com/Jetup13/es-theme-ChicueloAP)                   | ![](https://i.imgur.com/TAuhryJ.png)![](https://i.imgur.com/F8Htax4.png)|Yes|Untested|Untested|
 | [CodyFlux](https://github.com/CodyV59/es-theme-CODY-FLUX)                      | ![](https://i.imgur.com/zYng4m9.png)![](https://i.imgur.com/y3pCml2.png)|No |Yes|Untested|
 | [CodyFuckPlastic](https://github.com/CodyV59/es-theme-CODY-FUCKYPLASTICS)      | ![](https://i.imgur.com/QE6eBZL.png)![](https://i.imgur.com/1MMiymt.png)|No |Yes|Untested|
@@ -22,6 +23,7 @@
 | [Minimal-ArkOS](https://github.com/Jetup13/es-theme-minimal-arkos)             | ![](https://i.imgur.com/H7FaDsl.png)![](https://i.imgur.com/Hj3eXVF.png)|Yes|Yes|Untested|
 | [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Yes|
 | [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|Untested|
+| [SagaArtBook](https://github.com/Jetup13/es-theme-sagaartbook)                 | ![](https://i.imgur.com/Vnvn2I4.png)![](https://i.imgur.com/FLRdbeF.png)|Yes|Yes|Yes|
 | [SagaBox](https://github.com/Jetup13/es-theme-sagabox)                         | ![](https://i.imgur.com/byulo76.png)![](https://i.imgur.com/AzsyfjM.png)|Yes|Yes|Yes|
 | [SagaCrystal](https://github.com/Jetup13/es-theme-sagacrystal)                 | ![](https://i.imgur.com/aWazxRh.png)![](https://i.imgur.com/vdbLKdF.png)|Yes|Yes|Yes|
 | [SagaNX](https://github.com/Jetup13/es-theme-saganx)                           | ![](https://i.imgur.com/fDw8gzi.png)![](https://i.imgur.com/UGustp0.png)|Yes|Yes|Yes|
