@@ -5,7 +5,7 @@ Emulationstation hardcoded
 auto-allgames
 auto-favorites
 auto-lastplayed
-custom-collwctions
+custom-collections
 
 
 System |351elec|ArkOS|TheRA|
