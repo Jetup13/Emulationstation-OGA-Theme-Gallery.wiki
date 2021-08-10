@@ -43,7 +43,7 @@ Commodore VIC-20|vic20|vic20|vic20|
 Daphne|daphne|daphne|daphne|
 Doom|doom|doom|doom|
 EasyRPG|easyrpg|easyrpg|easyrpg|
-ECWolf|ecwolf|||
+ECWolf|ecwolf|wolf||
 Emerson Arcadia-2001|||arcadia
 Entex Adventure Vision|||advision|
 Final Burn Neo|fbn|||
