@@ -8,7 +8,7 @@ auto-lastplayed
 custom-collections
 
 
-System |351elec|ArkOS|TheRA|
+System |[351elec](https://github.com/351ELEC/351ELEC/wiki/Supported-Emulators-and-Ports)|[ArkOS](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information)|[TheRA](https://techtoytinker.com/handheld-corner)|
 -------|-------|-----|-----|
 3DO    |3do    |3do  |  |
 American Laser Games||alg||
