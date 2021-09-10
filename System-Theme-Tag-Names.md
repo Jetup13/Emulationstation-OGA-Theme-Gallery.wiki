@@ -24,7 +24,7 @@ Atari 800|atari800|atari800|atari800|
 Atari Lynx|atarilynx|atarilynx|atarilynx|
 Atari ST|atarist|atarist|atarist|
 Atari XEGS||atarixegs|atarixegs|
-Bally Astrocade|||astrocade|
+Bally Astrocade||astrocade|astrocade|
 Bandai Wonderswan Color|wonderswancolor|wonderswancolor|wonderswancolor|
 Bandai Wonderswan|wonderswan|wonderswan|wonderswan|
 BBC Micro|||bbc|
