@@ -99,7 +99,6 @@ Philips VideoPac|videopac|videopac|videopac|
 Pico-8|pico-8|pico-8|pico-8|
 Pokemon Mini|pokemini|pokemonmini|pokemini|
 Ports|ports|ports|ports|
-ResidualVM|residualvm|||
 Retroarch|retroarch|retroarch|retroarch|
 Sammy Atomiswave|atomiswave|atomiswave|atomiswave|
 ScummVM|scummvm|scummvm|scummvm|
@@ -114,7 +113,7 @@ Sega Genesis Hacks|genh|genh|genh|
 Sega Genesis|genesis|genesis|genesis|
 Sega Master System|mastersystem|mastersystem|mastersystem|
 Sega Mega-CD|megacd|||
-Sega Megadrive-Japan|megadrive-j|megadrive-japan|megadrive-j|
+Sega Megadrive-Japan|megadrive-japan|megadrive-japan|megadrive-j|
 Sega Megadrive|megadrive|megadrive|megadrive|
 Sega MSU Megadrive||msumd|msumd|
 Sega Naomi|naomi|naomi|naomi|
