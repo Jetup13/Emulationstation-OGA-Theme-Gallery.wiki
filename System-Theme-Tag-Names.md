@@ -89,7 +89,7 @@ Nintendo Gameboy Hacks|gbh|gbh|gbh|
 Nintendo Gameboy|gb|gb|gb|
 Nintendo Hacks|nesh|nesh|nesh|
 Nintendo Satellaview|satellaview|satellaview|satellaview|
-Nintendo Sufami|sufami|sufami|sufami|
+Nintendo Sufami||sufami|sufami|
 Nintendo Super Gameboy||sgb||
 Nintendo Virtual Boy|virtualboy|virtualboy|virtualboy|
 Nintendo|nes|nes|nes|
