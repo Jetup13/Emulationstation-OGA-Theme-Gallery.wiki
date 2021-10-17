@@ -32,7 +32,7 @@ Capcom Play System 1|cps1|cps1|cps1|
 Capcom Play System 2|cps2|cps2|cps2|
 Capcom Play System 3|cps3|cps3|cps3|
 ChaiLove|||chailove|
-Channel F||channelf|channelf|
+Channel F|channelf|channelf|channelf|
 Colecovision|colecovision|colecovision|colecovision|
 Commodore 128|c128|c128|c128|
 Commodore 16|c16|c16|c16|
@@ -70,7 +70,7 @@ Music|||music|
 NEC PC Engine CD|pce-cd|pcenginecd|pcenginecd|
 NEC PC Engine SuperGrafx|supergrafx|supergrafx|supergrafx|
 NEC PC Engine|pcengine|pcengine|pcengine|
-NEC PC-8800||pc88|pc88|
+NEC PC-8800|pc88|pc88|pc88|
 NEC PC-9800|pc98|pc98|pc98|
 NEC PC-FX|pcfx|pcfx|pcfx|
 NEC TurboGrafx-16|tg16|tg16|tg16|
@@ -89,7 +89,7 @@ Nintendo Gameboy Hacks|gbh|gbh|gbh|
 Nintendo Gameboy|gb|gb|gb|
 Nintendo Hacks|nesh|nesh|nesh|
 Nintendo Satellaview|satellaview|satellaview|satellaview|
-Nintendo Sufami||sufami|sufami|
+Nintendo Sufami|sufami|sufami|sufami|
 Nintendo Super Gameboy||sgb||
 Nintendo Virtual Boy|virtualboy|virtualboy|virtualboy|
 Nintendo|nes|nes|nes|
@@ -119,7 +119,7 @@ Sega MSU Megadrive||msumd|msumd|
 Sega Naomi|naomi|naomi|naomi|
 Sega Saturn|saturn|saturn|saturn|
 Sega VMU||vmu|vmu|
-Sharp X1||x1|x1|
+Sharp X1|x1|x1|x1|
 Sharp X68000|x68000|x68000|x68000|
 Sinclair ZX-81|zx81|zx81|zx81|
 Sinclair ZX-Spectrum|zxspectrum|zxspectrum|zxspectrum|
