@@ -33,5 +33,5 @@
 | [SagaSlice](https://github.com/Jetup13/es-theme-sagaslice)                     | ![](https://i.imgur.com/X87P87V.png)![](https://i.imgur.com/y0KmZ0k.png)|Yes|Yes|Yes|
 | [SagaWorld](https://github.com/Jetup13/es-theme-sagaworld)                     | ![](https://i.imgur.com/LXBuAL0.png)![](https://i.imgur.com/y0KmZ0k.png)|Yes|Yes|Yes|
 | [Solo-Horizontal](https://github.com/Jetup13/es-theme-solo-horizontal-arkos-ed)| ![](https://i.imgur.com/e6kvjab.png)![](https://i.imgur.com/uIUXD5a.png)|Yes|Untested|Untested|
-| [Switch](https://github.com/Jetup13/es-theme-switch)                           | ![](https://i.imgur.com/sY9zKoj.png)![](https://i.imgur.com/6y2M8aw.png)|Yes|Yes|Yes|
+| [Switch](https://github.com/Jetup13/es-theme-switch)                           | ![](https://i.imgur.com/YotwiRx.png)![](https://i.imgur.com/COEXgIU.png)|Yes|Yes|Yes|
 | [WoodyCody](https://github.com/CodyV59/es-theme-WOODY-CODY-RG351V)             | ![](https://i.imgur.com/bmtOQSQ.png)![](https://i.imgur.com/gfruypb.png)|No |Yes|Untested|
