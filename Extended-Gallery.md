@@ -18,7 +18,7 @@
 | [EpicMax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)           | ![](https://i.imgur.com/MqsPLDe.png)![](https://i.imgur.com/xtd7CHI.png)|Untested|Untested|Yes|
 | [Farfenkugell_Crystal](https://github.com/farfenkugell/es-theme-farfenkugell_crystal)   | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|Yes|
 | [Farfenkugell_EPICMAX](https://github.com/farfenkugell/es-theme-farfenkugell_EPICMAX)   | ![](https://i.imgur.com/4yYoavt.png)![](https://i.imgur.com/YtiBBnO.png)|Yes|No|No|
-| [Farfenkugell Lazy](https://github.com/farfenkugell/es-theme-farfenkugell_lazy) | ![](https://i.imgur.com/NDO997x.png)![](https://i.imgur.com/ezj1llu.png)|Yes|Yes|Yes|
+| [Farfenkugell Lazy](https://github.com/farfenkugell/es-theme-farfenkugell_lazy) | ![](https://i.imgur.com/4qqYx4Q.png)![](https://i.imgur.com/1u9pwBW.png)|Yes|Yes|Yes|
 | [Freeplay](https://github.com/Jetup13/es-theme-freeplay)                          | ![](https://i.imgur.com/GSDBVcI.png)![](https://i.imgur.com/GPsOC3y.png)|Yes|Yes|Untested|
 | [GBZ35_Mod](https://github.com/Jetup13/es-theme-gbz35_mod)                     | ![](https://i.imgur.com/wz67D79.png)![](https://i.imgur.com/sQhAmfm.png)|Yes|Yes|Untested|
 | [Magical-Pixel](https://github.com/Jetup13/es-theme-magical-pixel)             | ![](https://i.imgur.com/Dwcb1I3.png)![](https://i.imgur.com/g3tMmsl.png)|Yes|Yes|Untested|
