@@ -16,6 +16,7 @@
 | [EpicCody](https://github.com/CodyV59/es-theme-epic-cody-RG351P-M)             | ![](https://i.imgur.com/Xa034oj.png)![](https://i.imgur.com/cBjF2RO.png)|Yes|Untested|Untested|
 | [EpicCodyRG351V](https://github.com/CodyV59/es-theme-epic-cody-RG351V)         | ![](https://i.imgur.com/MNgX49P.png)![](https://i.imgur.com/mkDpib7.png)|Untested|Yes|Untested|
 | [EpicMax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)           | ![](https://i.imgur.com/MqsPLDe.png)![](https://i.imgur.com/xtd7CHI.png)|Untested|Untested|Yes|
+| [Farfenkugell_Columns](https://github.com/farfenkugell/es-theme-farfenkugell-columns)   | ![](https://i.imgur.com/PjYmUgM.png)![](https://i.imgur.com/Jtp4aHf.png)|No|No|Yes|
 | [Farfenkugell_Crystal](https://github.com/farfenkugell/es-theme-farfenkugell_crystal)   | ![](https://i.imgur.com/68qQxuK.png)![](https://i.imgur.com/LGXNfAq.png)|Yes|Yes|Yes|
 | [Farfenkugell_EPICMAX](https://github.com/farfenkugell/es-theme-farfenkugell_EPICMAX)   | ![](https://i.imgur.com/4yYoavt.png)![](https://i.imgur.com/YtiBBnO.png)|Yes|No|No|
 | [Farfenkugell Lazy](https://github.com/farfenkugell/es-theme-farfenkugell_lazy) | ![](https://i.imgur.com/4qqYx4Q.png)![](https://i.imgur.com/1u9pwBW.png)|Yes|Yes|Yes|
