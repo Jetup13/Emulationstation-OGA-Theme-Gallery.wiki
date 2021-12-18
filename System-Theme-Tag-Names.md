@@ -5,6 +5,7 @@ Emulationstation hardcoded
 auto-allgames
 auto-favorites
 auto-lastplayed
+auto-neverplayed
 custom-collections
 
 
