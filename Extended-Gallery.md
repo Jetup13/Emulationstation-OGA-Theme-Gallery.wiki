@@ -1,4 +1,6 @@
+Themes shown are from [CodyV59](https://github.com/CodyV59), [farfenkugell](https://github.com/farfenkugell), [Jetup13](https://github.com/Jetup13), and [TheBenny](https://github.com/TheBenny).
 
+Themes might appear different while on the actual devices. This is due to images being taken on PC.  
 
 | Theme Name        | Preview     |480x320|640x480|854x480|
 | ------------------|:-------------:|:------:|:------:|:------:|
@@ -26,6 +28,11 @@
 | [Minimal-ArkOS](https://github.com/Jetup13/es-theme-minimal-arkos)             | ![](https://i.imgur.com/H7FaDsl.png)![](https://i.imgur.com/Hj3eXVF.png)|Yes|Yes|Untested|
 | [NES-Box](https://github.com/Jetup13/es-theme-nes-box)                         | ![](https://i.imgur.com/U9xnQ6V.png)![](https://i.imgur.com/9VAzN8U.png)|Yes|Yes|Yes|
 | [Pixel](https://github.com/Jetup13/es-theme-pixel)                             | ![](https://i.imgur.com/GWTZURK.png)![](https://i.imgur.com/BhfMQSx.png)|Yes|Yes|Untested|
+| [RetroBenny-NesBox-BlackBG](https://github.com/TheBenny/RG351V-RetroBenny-NesBox-BlackBG)      | ![](https://i.imgur.com/IieWoUM.png)![](https://i.imgur.com/lPNdAuy.png)|No|Yes|No|
+| [RetroBenny-NesBox-Wood](https://github.com/TheBenny/RG351V-RetroBenny-NesBox-Wood)            | ![](https://i.imgur.com/Vezdixt.png)![](https://i.imgur.com/eiBzPU9.png)|No|Yes|No|
+| [RetroBenny-NesMini](https://github.com/TheBenny/RG3551V-RetroBenny-NesMini)   | ![](https://i.imgur.com/a1Hdxi7.png)![](https://i.imgur.com/6KdXATD.png)|No|Yes|No|
+| [RetroBenny-PS2](https://github.com/TheBenny/RG351V-RetroBenny-PS2)            | ![](https://i.imgur.com/uQo9wuF.png)![](https://i.imgur.com/aPfQM1g.png)|No|Yes|No|
+| [RetroBenny-PS5](https://github.com/TheBenny/RG351V-RetroBenny-PS5)            | ![](https://i.imgur.com/zwGIMTb.png)![](https://i.imgur.com/Y9r8Unu.png)|No|Yes|No|
 | [SagaArtBook](https://github.com/Jetup13/es-theme-sagaartbook)                 | ![](https://i.imgur.com/Vnvn2I4.png)![](https://i.imgur.com/FLRdbeF.png)|Yes|Yes|Yes|
 | [SagaBox](https://github.com/Jetup13/es-theme-sagabox)                         | ![](https://i.imgur.com/byulo76.png)![](https://i.imgur.com/AzsyfjM.png)|Yes|Yes|Yes|
 | [SagaCrystal](https://github.com/Jetup13/es-theme-sagacrystal)                 | ![](https://i.imgur.com/aWazxRh.png)![](https://i.imgur.com/vdbLKdF.png)|Yes|Yes|Yes|
