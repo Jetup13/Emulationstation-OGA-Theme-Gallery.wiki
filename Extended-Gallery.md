@@ -33,7 +33,7 @@ Themes might appear different while on the actual devices. This is due to images
 | [RetroBenny-NesMini](https://github.com/TheBenny/RG3551V-RetroBenny-NesMini)   | ![](https://i.imgur.com/a1Hdxi7.png)![](https://i.imgur.com/6KdXATD.png)|No|Yes|No|
 | [RetroBenny-PS2](https://github.com/TheBenny/RG351V-RetroBenny-PS2)            | ![](https://i.imgur.com/uQo9wuF.png)![](https://i.imgur.com/aPfQM1g.png)|No|Yes|No|
 | [RetroBenny-PS5](https://github.com/TheBenny/RG351V-RetroBenny-PS5)            | ![](https://i.imgur.com/zwGIMTb.png)![](https://i.imgur.com/Y9r8Unu.png)|No|Yes|No|
-| [RetroNeon](https://github.com/Akira-N28/RetroNeon-an_ArkOS_theme)             | ![](https://i.imgur.com/nB6JrNM.png)![](https://i.imgur.com/z2a5jOa.png)|Untested|Yes|Untested|
+| [RetroNeon](https://github.com/Akira-N28/es-theme-RetroNeon)                   | ![](https://i.imgur.com/nB6JrNM.png)![](https://i.imgur.com/z2a5jOa.png)|Untested|Yes|Untested|
 | [SagaArtBook](https://github.com/Jetup13/es-theme-sagaartbook)                 | ![](https://i.imgur.com/Vnvn2I4.png)![](https://i.imgur.com/FLRdbeF.png)|Yes|Yes|Yes|
 | [SagaBox](https://github.com/Jetup13/es-theme-sagabox)                         | ![](https://i.imgur.com/byulo76.png)![](https://i.imgur.com/AzsyfjM.png)|Yes|Yes|Yes|
 | [SagaCrystal](https://github.com/Jetup13/es-theme-sagacrystal)                 | ![](https://i.imgur.com/aWazxRh.png)![](https://i.imgur.com/vdbLKdF.png)|Yes|Yes|Yes|
